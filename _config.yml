@@ -1,0 +1,7 @@
+title: "Aanchal Codes & Writes"
+description: "Breaking down Java, SQL, Spring Boot & AWS into stories you’ll actually understand."
+author: "Aanchal Agarwal"
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
